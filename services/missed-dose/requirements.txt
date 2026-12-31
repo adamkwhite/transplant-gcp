@@ -1,5 +1,5 @@
 # Google ADK for multi-agent system (install first)
-google-adk==1.31.1
+google-adk==2.5.0
 
 # Google Cloud Services
 google-cloud-firestore==2.13.0
